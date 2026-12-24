@@ -1,5 +1,7 @@
 # ollama-mcp
 
+[![CI](https://github.com/JMRussas/ollama-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/JMRussas/ollama-mcp/actions/workflows/ci.yml)
+
 An MCP (Model Context Protocol) server that exposes local [Ollama](https://ollama.com) instances as tools for [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
 Lets Claude offload code generation, drafts, embeddings, and quick questions to your local GPUs.
